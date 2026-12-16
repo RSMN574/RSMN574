@@ -1,76 +1,33 @@
-#  👋 Hi, I'm 趙瑋凱 (Wei-Kai Chao)
+### 趙瑋凱 Wei-Kai Chao
 
-<div align="center">
-
-![Header](https://capsule-render.vercel.app/render?type=waving&color=auto&height=200&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=40&animation=fadeIn)
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=CP+%26+Algorithms+Enthusiast;Flutter+%26+Full-Stack+Developer;Hardware+%26+System+Explorer)](https://git.io/typing-svg)
-
-</div>
-
-## 🚀 About Me
-
-- 🎓 High School Student passionate about **Computer Science** & **Competitive Programming**
-- 💡 Building **[台灣通 TransTaiwan]**, an integrated multi-modal public transit application
-- 🛠️ Currently exploring: **Graph Algorithms (Dijkstra, Dynamic Programming)**, **Flutter Mobile Dev**, and **Hardware Security Diagnostics**
-- 🚴 Life Outside Coding: **Road Cycling**, Flight Simulation (X-Plane/MSFS), and Urban Transit Optimization
+高中生，在台灣。喜歡把東西做到真的能用：手機 App、地圖與路線演算法、塞進小板子裡的系統，偶爾也寫寫資安工具。
+寫程式以外的時間大多在騎公路車，或在 X-Plane / MSFS 裡飛。
 
 ---
 
-## 🛠️ Tech Stack & Tools
+#### 正在做的
 
-### 💻 Programming Languages
-p
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
+**[臺灣通](https://github.com/RSMN574/APP)** · Flutter  
+整合全台公車、捷運、臺鐵、高鐵、航班、YouBike、停車與路況的 Android App。APK 在 [Releases](https://github.com/RSMN574/APP/releases/latest)。
 
-### 🌐 Frameworks & Ecosystems
+**[台灣通地圖與路線伺服器](https://github.com/RSMN574/tw_road_planner)** · Node.js  
+App 裡的地圖就是它提供的。用全台 OpenStreetMap 建道路圖，算汽機車、腳踏車、步行路線；大眾運輸用 RAPTOR 跑 TDX 時刻表，還有即時路況和 GPS 導航。伺服器零依賴，只要 Node.js。
 
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+**[liftcate](https://github.com/RSMN574/liftcate)** · C++ / ESP8266  
+在只有約 80 KB RAM 的 ESP8266 上做一個用起來像 Linux 的系統：多使用者登入、POSIX shell、背景工作與 `cron`、`/proc`、迷你 Python，還能在 shell 裡直接問 Claude。
+
+**[antiVirs](https://github.com/RSMN574/antiVirs)** · PowerShell  
+Windows 資訊竊取程式（RedLine、Lumma、ClickFix 這類）的唯讀鑑識工具。不刪檔、不碰登錄檔、不讀密碼，只收集痕跡並產出有證據、有分數的報告。
+
+#### Raspberry Pi 5 上的小實驗
+
+- **[pi_ai_assistant](https://github.com/RSMN574/pi_ai_assistant)**：本地語音助理，喚醒詞 → Sherpa-ONNX 語音辨識 → Ollama 跑 Qwen → Kokoro 語音合成，介面用 PySide6。
+- **[pi_ai_camera](https://github.com/RSMN574/pi_ai_camera)**：C++ + ONNX Runtime 跑 YOLOv8n 物件偵測，接伺服馬達做追蹤。
 
 ---
 
-## 📌 Featured Projects
+#### 常用
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| 🚌 **TransTaiwan (台灣通)** | 全台大眾運輸整合 App（公車即時動態、軌道網絡、YouBike） | `Flutter` `Node.js` `MySQL` |
-| 🗺️ **Route Graph Engine** | 公車路網圖論引擎（包含轉乘懲罰的 Dijkstra 最短路徑演算法） | `Node.js` `Graph Theory` |
-| 🎨 **Interactive Vector Transit Layout** | 基於 CustomPainter 的向量捷運路網互動地圖 | `Flutter` `BFS` |
+`Dart` `Flutter` `Node.js` `C++` `Python` `PowerShell` `SQL` `Linux` `Raspberry Pi` `ESP8266`
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-
-<br />
-
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=YOUR-GITHUB-USERNAME&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 📫 Let's Connect!
-
-- ✉️ Email: `your.email@example.com`
-- 🌐 Blog / Portfolio: `https://your-portfolio.com` (選填)
-
-<div align="center">
-  <sub>Designed with ❤️ by 趙瑋凱</sub>
-</div>
+<sub>大部分專案的說明都是中文；有問題或建議歡迎直接開 issue。</sub>
