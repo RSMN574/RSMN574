@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="趙瑋凱 Wei-Kai Chao 的專案路線圖">
+<style>
+.t{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Segoe UI",sans-serif;fill:#1f2328}
+.m{font-family:ui-monospace,"SF Mono","JetBrains Mono",Consolas,monospace;fill:#656d76}
+</style>
+<rect x="1" y="1" width="1198" height="338" rx="14" stroke="#d0d7de" stroke-width="2" fill="#ffffff"/>
+<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#f3f4f6"/></pattern></defs>
+<rect x="500" y="20" width="680" height="300" fill="url(#g)"/>
+<text class="t" x="60" y="150" font-size="58" font-weight="700" letter-spacing="4">趙瑋凱</text>
+<text class="m" x="62" y="190" font-size="17">Wei-Kai Chao  /  @RSMN574</text>
+<text class="t" x="62" y="238" font-size="18" opacity=".85">做 App、算路線，把系統塞進小板子。</text>
+<line x1="62" y1="262" x2="122" y2="262" stroke="#1f2328" stroke-width="3" opacity=".25"/>
+<path id="p0" d="M560,90 L740,90 L840,190" fill="none" stroke="#1677ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="p1" d="M560,290 L740,290 L840,190" fill="none" stroke="#22a06b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="p2" d="M1140,90 L940,90 L840,190" fill="none" stroke="#f08c00" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="p3" d="M1140,190 L840,190" fill="none" stroke="#8957e5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="p4" d="M1140,290 L940,290 L840,190" fill="none" stroke="#e5484d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="628" cy="90" r="5" fill="#ffffff" stroke="#1677ff" stroke-width="3"/>
+<circle cx="686" cy="90" r="5" fill="#ffffff" stroke="#1677ff" stroke-width="3"/>
+<circle cx="628" cy="290" r="5" fill="#ffffff" stroke="#22a06b" stroke-width="3"/>
+<circle cx="686" cy="290" r="5" fill="#ffffff" stroke="#22a06b" stroke-width="3"/>
+<circle cx="1064" cy="90" r="5" fill="#ffffff" stroke="#f08c00" stroke-width="3"/>
+<circle cx="1000" cy="90" r="5" fill="#ffffff" stroke="#f08c00" stroke-width="3"/>
+<circle cx="1026" cy="190" r="5" fill="#ffffff" stroke="#8957e5" stroke-width="3"/>
+<circle cx="930" cy="190" r="5" fill="#ffffff" stroke="#8957e5" stroke-width="3"/>
+<circle cx="1064" cy="290" r="5" fill="#ffffff" stroke="#e5484d" stroke-width="3"/>
+<circle cx="1000" cy="290" r="5" fill="#ffffff" stroke="#e5484d" stroke-width="3"/>
+<circle r="5.5" fill="#1f2328"><animateMotion dur="6.5s" repeatCount="indefinite" keyPoints="0;1;1;0;0" keyTimes="0;0.42;0.5;0.92;1" calcMode="linear"><mpath href="#p0"/></animateMotion></circle>
+<circle r="5.5" fill="#1f2328"><animateMotion dur="7.5s" repeatCount="indefinite" keyPoints="0;1;1;0;0" keyTimes="0;0.42;0.5;0.92;1" calcMode="linear"><mpath href="#p1"/></animateMotion></circle>
+<circle r="5.5" fill="#1f2328"><animateMotion dur="5.5s" repeatCount="indefinite" keyPoints="0;1;1;0;0" keyTimes="0;0.42;0.5;0.92;1" calcMode="linear"><mpath href="#p2"/></animateMotion></circle>
+<circle r="5.5" fill="#1f2328"><animateMotion dur="4.5s" repeatCount="indefinite" keyPoints="0;1;1;0;0" keyTimes="0;0.42;0.5;0.92;1" calcMode="linear"><mpath href="#p3"/></animateMotion></circle>
+<circle r="5.5" fill="#1f2328"><animateMotion dur="8s" repeatCount="indefinite" keyPoints="0;1;1;0;0" keyTimes="0;0.42;0.5;0.92;1" calcMode="linear"><mpath href="#p4"/></animateMotion></circle>
+<circle cx="560" cy="90" r="10" fill="#ffffff" stroke="#1677ff" stroke-width="5"/>
+<text class="t" x="560" y="66" font-size="20" font-weight="600" text-anchor="start">臺灣通</text>
+<text class="m" x="560" y="124" font-size="13" text-anchor="start">Flutter · Android</text>
+<circle cx="560" cy="290" r="10" fill="#ffffff" stroke="#22a06b" stroke-width="5"/>
+<text class="t" x="560" y="266" font-size="20" font-weight="600" text-anchor="start">tw_road_planner</text>
+<text class="m" x="560" y="324" font-size="13" text-anchor="start">Node.js · OSM · RAPTOR</text>
+<circle cx="1140" cy="90" r="10" fill="#ffffff" stroke="#f08c00" stroke-width="5"/>
+<text class="t" x="1140" y="66" font-size="20" font-weight="600" text-anchor="end">liftcate</text>
+<text class="m" x="1140" y="124" font-size="13" text-anchor="end">C++ · ESP8266</text>
+<circle cx="1140" cy="190" r="10" fill="#ffffff" stroke="#8957e5" stroke-width="5"/>
+<text class="t" x="1140" y="166" font-size="20" font-weight="600" text-anchor="end">pi_ai_*</text>
+<text class="m" x="1140" y="224" font-size="13" text-anchor="end">Raspberry Pi 5</text>
+<circle cx="1140" cy="290" r="10" fill="#ffffff" stroke="#e5484d" stroke-width="5"/>
+<text class="t" x="1140" y="266" font-size="20" font-weight="600" text-anchor="end">antiVirs</text>
+<text class="m" x="1140" y="324" font-size="13" text-anchor="end">PowerShell · forensics</text>
+<rect x="818" y="168" width="44" height="44" rx="22" fill="#ffffff" stroke="#1f2328" stroke-width="5"/>
+</svg>
