@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="趙瑋凱 Wei-Kai Chao：臺灣通、tw_road_planner、liftcate、pi_ai_*、antiVirs" src="assets/header-light.svg" width="100%">
+  <img alt="Nick：會轉的地球，和臺灣通、tw_road_planner、liftcate、pi_ai_*、antiVirs" src="assets/header-light.svg" width="100%">
 </picture>
 
 <br>
